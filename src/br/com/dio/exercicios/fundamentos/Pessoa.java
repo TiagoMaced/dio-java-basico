@@ -16,11 +16,12 @@ public class Pessoa {
         String name = scanner.next();
 
         System.out.println("Digite o ano em que voce nasceu");
-        int birtYear = scanner.nextInt();
+        int birthYear = scanner.nextInt();
 
         int currentYear = LocalDate.now().getYear();
-        int age = currentYear - birtYear;
+        int age = currentYear - birthYear;
 
         System.out.println(name + " voce tem " + age + " anos");
+        scanner.close();
     }
 }
